@@ -9,6 +9,8 @@ FNGameProj 4.5 : https://mega.nz/file/Gpw20KpZ#UWVt1YCd6_iiIX5bgacq_znFC41TrOYLk
 FNGameProj 7.40 : https://github.com/FortniteModdingHub/FNGameProj/tree/%2B%2BFortnite%2BRelease-7.40 (By @zyloxmods)
 
 FNGameProj 8.51 : https://github.com/FortniteModdingHub/FNGameProj/tree/%2B%2BFortnite%2BRelease-8.51 (By @zyloxmods)
-                  https://github.com/Clixxzydev/FN_GameProj-Ver8.51 (By @ClixxzyDev)
-                  https://github.com/ItzAndingly/Evo-Modding-Project (By @ItzAndingly)
+
+https://github.com/Clixxzydev/FN_GameProj-Ver8.51 (By @ClixxzyDev)
+                  
+https://github.com/ItzAndingly/Evo-Modding-Project (By @ItzAndingly)
                   
